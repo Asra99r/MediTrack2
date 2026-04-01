@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MediTrack</title>
+
+    
+    <link rel="stylesheet" href="CSS\contact.css">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+<header>
+    <nav>
+        <div class="logo-container">
+           <img src="Media/LOGO.png" alt="MediTrack Logo">
+        </div>
+    <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pharmacy1.html">Pharmacy Catalog</a></li>
+                <li><a href="About-us.html">About Us</a></li>
+                <li><a href="Contact-us.html">Contact Us</a></li>
+            </ul>
+    </nav>
+</header>
+
+
+<section class="contact-container">
+
+    <div class="contact-text">
+        <span class="badge">Get in Touch</span>
+        <h1>Contact <strong>Our Team</strong></h1>
+        <h2>We are here to help you with your health journey.  
+        Feel free to send us a message anytime.</h2>
+    </div>
+
+    <form class="contact-form">
+
+    
+    <div class="row">
+        <div class="input-group">
+            <input type="text" placeholder="First Name" required maxlength="20">
+        </div>
+
+        <div class="input-group">
+            <input type="text" placeholder="Last Name" required maxlength="20">
+        </div>
+    </div>
+
+    
+    <div class="gender-group">
+    <p>Gender:</p>
+
+    <label class="gender-option">
+        <input type="radio" name="gender" value="male" required>
+        Male
+    </label>
+
+    <label class="gender-option">
+        <input type="radio" name="gender" value="female">
+        Female
+    </label>
+    </div>
+
+    
+    <div class="input-group">
+        <input type="tel" placeholder="Mobile Number" 
+        pattern="[0-9]{10}" 
+        maxlength="10" 
+        required>
+    </div>
+
+    
+    <div class="input-group">
+        <label>Date of Birth:</label>
+        <input type="date" required>
+    </div>
+
+    
+    <div class="input-group">
+        <input type="email" placeholder="Email Address" required>
+    </div>
+
+    
+    <div class="input-group">
+        <label>Preferred Language:</label>
+        <select required>
+            <option value="">Select Language</option>
+            <option>Arabic</option>
+            <option>English</option>
+            <option>French</option>
+        </select>
+    </div>
+
+    
+    <div class="input-group">
+        <input type="text" placeholder="Subject" maxlength="50">
+    </div>
+
+    
+    <div class="input-group">
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+    </div>
+
+    <button type="submit" class="btn-primary">Send Message</button>
+
+    
+    <p class="success-message">✅ Message ready to send!</p>
+
+</form>
+
+</section>
+
+
+<footer>
+    <div class="line"></div>
+
+    <div class="footer-content">
+        <p class="brand"><strong>MediTrack</strong></p>
+
+        <p class="footer-text">
+            Stay connected with us through our social platforms
+        </p>
+
+        
+        <div class="social-icons">
+            <a href="https://twitter.com" target="_blank">
+                <i class="fab fa-twitter"></i>
+            </a>
+
+            <a href="https://instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://facebook.com" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="mailto:meditrack@gmail.com">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 MediTrack. All rights reserved. <br>
+            <span>A university project for Jeddah University.</span>
+        </p>
+    </div>
+
+    
+    <div class="bottom-bar"></div>
+</footer>
+
+</body>
+</html>
